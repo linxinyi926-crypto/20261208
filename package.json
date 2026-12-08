@@ -1,0 +1,13 @@
+{
+  "name": "island-multiplayer-game",
+  "version": "1.0.0",
+  "description": "3D 低多邊形島嶼多人連線與集章測驗伺服器",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.5"
+  }
+}
